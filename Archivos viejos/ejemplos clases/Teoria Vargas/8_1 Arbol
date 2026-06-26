@@ -1,0 +1,32 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+typedef struct Nodo {
+    int dato;
+    struct Nodo* izq;
+    struct Nodo* der;
+} Nodo;
+
+//preorden
+void preorden(Nodo* a) {
+    if (a != NULL) {
+        printf("%d", a->dato);
+        preorden(a->izq);
+        preorden(a->der);
+    }
+}
+
+void postorden(Nodo* a) {
+    if (a != NULL) {
+        postorden(a->izq);
+        postorden(a->der);
+        printf("%d", a->dato);
+    }
+}
+void inorden(Nodo* a) {
+    if (a != NULL) {
+        inorden(a->izq);
+        printf("%d", a->dato);
+        inorden(a->der);
+    }
+}
