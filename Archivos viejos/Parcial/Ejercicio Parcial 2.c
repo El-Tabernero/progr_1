@@ -34,7 +34,7 @@ int main() {
     numdivisibles(arreglo, FILAS * COLUMNAS);
 
 return 0;
-};
+}
 
 void mostrarMatriz(int matrizA[FILAS][COLUMNAS])
 {

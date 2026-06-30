@@ -68,8 +68,8 @@ int main() {
     int opcion;
     while (1) {
         printf("Elija el tipo de recorrido:\n");
-        printf("1. Preorden\n");
-        printf("2. Inorden\n");
+        printf("1. Inorden\n");
+        printf("2. Preorden\n");
         printf("3. Postorden\n");
         printf("4. Buscar\n");
         printf("5. Salir\n");
@@ -78,16 +78,16 @@ int main() {
 
         switch (opcion) {
             case 1:
-                printf("Preorden: \n");
+                printf("Inorden: \n");
                 printf("-----------\n"); //espacios 
-                preorden(raiz);
+                inorden(raiz);
                 printf("\n");
                 printf("-----------\n");
                 break;
             case 2:
-                printf("Inorden: \n");
+                printf("Preorden: \n");
                 printf("-----------\n");
-                inorden(raiz);
+                preorden(raiz);
                 printf("\n");
                 printf("-----------\n");
                 break;
@@ -119,7 +119,7 @@ int main() {
             case 5:
                 exit(0);
             default:
-                printf("Opción inválida. Intente de nuevo.\n");
+                printf("Opcion invalida . Intente de nuevo.\n");
         }
     }
 
